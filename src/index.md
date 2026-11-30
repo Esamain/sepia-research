@@ -95,5 +95,15 @@ description: Sepia Research is an independent, evidence-first genealogy and hist
   <p style="margin-top:22px"><a class="btn btn-primary" href="/contact/">Ask a question about your research</a></p>
 </section>
 
+
+<section class="section">
+  <div class="section-head">
+    <h2>Open research</h2>
+    <p>Our research methodology is preregistered and public on OSF.</p>
+  </div>
+  <p><a class="btn btn-secondary" href="/open-research/">See the open research page</a></p>
+  <p class="muted">DOI: 10.17605/OSF.IO/87D6A · <a href="https://osf.io/87d6a/" rel="noopener">Registration</a> · <a href="https://osf.io/p2s9w/" rel="noopener">Project</a></p>
+</section>
+
 <hr class="rule">
 <p class="muted" style="text-align:center">© 2026 Brian Reagan / Sepia Research · Indianapolis, Indiana · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a></p>
