@@ -38,8 +38,6 @@ The PRISMA-ScR report is also available as a LuaLaTeX-rendered, enriched PDF
 </div>
 <p class="muted"><a href="/assets/PRISMA_SCR_REPORT_LUALATEX_20261130.pdf" download>Download the PDF</a> (opens in your browser / PDF reader)</p>
 
-<p class="muted"><a href="/assets/PRISMA_SCR_REPORT_LUALATEX_20261130.pdf" download>Download the PDF</a> (opens in your browser / PDF reader)</p>
-
 ### Naming note
 
 This report describes the operating standard for the research systems behind Sepia Research.
