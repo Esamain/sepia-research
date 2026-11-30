@@ -1,0 +1,8 @@
+---
+layout: base.njk
+---
+<article>
+  <h1 class="page-title">{{ title }}</h1>
+  {% if lede %}<p class="lede-block">{{ lede }}</p>{% endif %}
+  <div class="prose">{{ content | safe }}</div>
+</article>
