@@ -38,3 +38,13 @@ The PRISMA-ScR report is also available as a LuaLaTeX-rendered, enriched PDF
 </div>
 <p class="muted"><a href="/assets/PRISMA_SCR_REPORT_LUALATEX_20261130.pdf" download>Download the PDF</a> (opens in your browser / PDF reader)</p>
 
+<p class="muted"><a href="/assets/PRISMA_SCR_REPORT_LUALATEX_20261130.pdf" download>Download the PDF</a> (opens in your browser / PDF reader)</p>
+
+### Naming note
+
+This report describes the operating standard for the research systems behind Sepia Research.
+Those systems were renamed on 2026-11-30: **ERIS → Ciste Riagáin** and **GIS → Síol Riagáin**
+(the Irish: *Ciste Riagáin* — Reagan's archive/chest; *Síol Riagáin* — Reagan's seed/lineage).
+The report's wording predates that adoption and has been preserved unchanged; references to
+"ERIS/GIS" in the text mean the same systems now published as Ciste Riagáin / Síol Riagáin.
+
