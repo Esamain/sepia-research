@@ -23,3 +23,10 @@ traceable sources, honest uncertainty, no overclaiming — apply to our own rese
 preregistration means the plan is fixed and checkable, and the results are public.
 
 > All OSF content is public and freely accessible. No protected or client data is included.
+
+## Enriched report (PDF)
+
+A LuaLaTeX-rendered, enriched PDF of the PRISMA-ScR report is available:
+[PRISMA-ScR report — LuaLaTeX rendering](/assets/PRISMA_SCR_REPORT_LUALATEX_20261130.pdf)
+(11 pages; content identical to the adopted report; bookmarks, hyperlinked DOI, styled tables).
+
