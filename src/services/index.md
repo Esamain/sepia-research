@@ -1,7 +1,7 @@
 ---
 layout: page.njk
 title: Services
-lede: The Focused Genealogy &amp; Historical Research Assessment — one bounded question, documented from primary sources, with an honest answer you can check.
+lede: The Focused Genealogy & Historical Research Assessment — one bounded question, documented from primary sources, with an honest answer you can check.
 ---
 ## The Focused Genealogy &amp; Historical Research Assessment
 
