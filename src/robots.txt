@@ -1,2 +1,5 @@
 User-agent: *
 Allow: /
+# Intentional decision (2026-12-04): allow all crawlers (search + AI retrieval + AI training).
+# Revisit if the practice decides to block AI-training crawlers (e.g. GPTBot/ClaudeBot/PerplexityBot)
+# while continuing to allow search + retrieval bots.
