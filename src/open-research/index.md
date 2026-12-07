@@ -27,7 +27,8 @@ preregistration means the plan is fixed and checkable, and the results are publi
 ## Enriched report (PDF)
 
 The PRISMA-ScR report is also available as a LuaLaTeX-rendered, enriched PDF
-(5 pages; content identical to the adopted report; bookmarks, hyperlinked DOI, styled tables).
+(9 pages; the adopted report with Appendix A, B, and C inlined into one document;
+bookmarks, hyperlinked DOI, styled tables).
 
 <div class="pdf-embed">
   <iframe src="/assets/PRISMA_SCR_REPORT_LUALATEX_20261130.pdf"
