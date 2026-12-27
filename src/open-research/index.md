@@ -47,50 +47,35 @@ immutable preregistered plan; the live project p2s9w carries the refreshed files
   (48/48 fulltext — not abstract-only); extraction confidence 0.0 (unmeasured,
   per protocol — no overclaiming).
 
-### Refreshed reports (2026-12-27)
+## Research report — refresh (2026-12-27)
 
-The narrative synthesis and the PRISMA-ScR report were refreshed on 2026-12-27
-with the fulltext-grounded evidence. Both are rendered here as PDFs.
-
-<div class="pdf-embed">
-  <iframe src="/assets/SYNTHESIS_REFRESH_20261227.pdf"
-          title="Synthesis refresh (2026-12-27)"
-          loading="lazy"
-          style="width:100%; height:80vh; border:1px solid #C9CDD4; border-radius:4px; background:#fff;"
-          aria-label="Embedded PDF of the synthesis refresh"></iframe>
-</div>
+The complete research report for the successor-track refresh — narrative synthesis
+(SQ1–SQ7), PRISMA-ScR reporting, and the RAISE v4 / trAIce AI-transparency appendix —
+is combined into one document and rendered below.
 
 <div class="pdf-embed">
-  <iframe src="/assets/PRISMA_SCR_REPORT_20261227.pdf"
-          title="PRISMA-ScR report refresh (2026-12-27)"
+  <iframe src="/assets/RESEARCH_REPORT_REFRESH_20261227.pdf"
+          title="Research report — successor-track refresh (2026-12-27)"
           loading="lazy"
           style="width:100%; height:80vh; border:1px solid #C9CDD4; border-radius:4px; background:#fff;"
-          aria-label="Embedded PDF of the PRISMA-ScR report refresh"></iframe>
+          aria-label="Embedded PDF of the research report refresh"></iframe>
 </div>
+<p class="muted"><a href="/assets/RESEARCH_REPORT_REFRESH_20261227.pdf" download>Download the report (PDF)</a> (opens in your browser / PDF reader)</p>
 
 ### Records (deliverables, on OSF project p2s9w)
 
-The machine-readable records behind the refresh are public on the OSF project
-(<a href="https://osf.io/p2s9w/" rel="noopener">osf.io/p2s9w</a>):
+The individual machine-readable records behind the refresh are public on the OSF
+project (<a href="https://osf.io/p2s9w/" rel="noopener">osf.io/p2s9w</a>):
 
-- Synthesis refresh (Markdown)
-- PRISMA-ScR report refresh (Markdown)
-- RAISE v4 / trAIce appendix (Markdown)
-- Cross-theme tallies (JSON, 48 records)
+- <a href="https://osf.io/p2s9w/" rel="noopener">Synthesis refresh (Markdown)</a>
+- <a href="https://osf.io/p2s9w/" rel="noopener">PRISMA-ScR report refresh (Markdown)</a>
+- <a href="https://osf.io/p2s9w/" rel="noopener">RAISE v4 / trAIce appendix (Markdown)</a>
+- <a href="https://osf.io/p2s9w/" rel="noopener">Cross-theme tallies (JSON, 48 records)</a>
 
-## Adopted baseline report (2026-11-08, unchanged)
+## Adopted baseline (2026-11-08, unchanged)
 
-The originally adopted PRISMA-ScR report (2026-11-08, LuaLaTeX-rendered
-2026-11-30) remains the frozen baseline and is preserved below.
-
-<div class="pdf-embed">
-  <iframe src="/assets/PRISMA_SCR_REPORT_LUALATEX_20261130.pdf"
-          title="PRISMA-ScR report (LuaLaTeX rendering)"
-          loading="lazy"
-          style="width:100%; height:80vh; border:1px solid #C9CDD4; border-radius:4px; background:#fff;"
-          aria-label="Embedded PDF of the PRISMA-ScR report"></iframe>
-</div>
-<p class="muted"><a href="/assets/PRISMA_SCR_REPORT_LUALATEX_20261130.pdf" download>Download the baseline PDF</a> (opens in your browser / PDF reader)</p>
+The originally adopted PRISMA-ScR report (2026-11-08, LuaLaTeX-rendered 2026-11-30)
+remains the frozen baseline and is preserved. <a href="/assets/PRISMA_SCR_REPORT_LUALATEX_20261130.pdf">Download the baseline PDF</a>.
 
 ### Naming note
 
