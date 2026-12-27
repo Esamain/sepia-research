@@ -9,15 +9,15 @@ lede: Sepia Research is an independent, evidence-first genealogy and historical 
 
 ### The name
 
-**Sepia** is the archival pigment — the warm brown of aged photographs and documents. It stands for the practice's focus: working directly with the historical record, carefully and honestly, wherever the evidence leads.
+**Sepia** is the archival pigment: the warm brown of aged photographs and documents. It stands for the practice's focus: working directly with the historical record, carefully and honestly, wherever the evidence leads.
 
 ### The researcher
 
-The practice is owned and operated by **Brian Reagan**, an independent researcher building a disciplined, document-grounded research practice. Brian is **not an accredited or certified professional genealogist** (no CG or AG credential), and the practice does not claim accreditation. What Sepia Research offers is careful, transparent, evidence-first work — done to professional-genealogy ethical standards.
+The practice is owned and operated by **Brian Reagan**, an independent researcher building a disciplined, document-grounded research practice. Brian is **not an accredited or certified professional genealogist** (no CG or AG credential), and the practice does not claim accreditation. What Sepia Research offers is careful, transparent, evidence-first work, done to professional-genealogy ethical standards.
 
 ### Independence
 
-Sepia Research is an independent practice. It is not affiliated with, endorsed by, or a representative of the Association of Professional Genealogists (APG), the Board for Certification of Genealogists (BCG), ICAPGen, or any credentialing body. Ethical guidance is drawn from widely accepted professional standards in genealogy (such as the APG Code of Ethics), applied as operating principles — not as membership or accreditation.
+Sepia Research is an independent practice. It is not affiliated with, endorsed by, or a representative of the Association of Professional Genealogists (APG), the Board for Certification of Genealogists (BCG), ICAPGen, or any credentialing body. Ethical guidance is drawn from widely accepted professional standards in genealogy (such as the APG Code of Ethics), applied as operating principles, not as membership or accreditation.
 
 <div class="grid grid-3" style="margin-top:26px">
   <div class="card"><div class="kicker">Approach</div><h3>Sources first</h3><p>Claims trace to specific records, with citation and provenance.</p></div>

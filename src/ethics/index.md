@@ -1,11 +1,11 @@
 ---
 layout: page.njk
 title: Ethics
-lede: The ethical and professional standards Sepia Research operates by — evidence, privacy, honesty, and respect for records.
+lede: "The ethical and professional standards Sepia Research operates by: evidence, privacy, honesty, and respect for records."
 ---
 ## Ethics and standards
 
-Sepia Research operates by a set of professional-genealogy ethical principles. These are **operating commitments** — grounded in the widely accepted standards of the genealogical profession (including the spirit of the APG Code of Ethics and the standards of practice in the field) — applied to this independent practice.
+Sepia Research operates by a set of professional-genealogy ethical principles. These are **operating commitments**, grounded in the widely accepted standards of the genealogical profession (including the spirit of the APG Code of Ethics and the standards of practice in the field), applied to this independent practice.
 
 <div class="grid grid-2">
   <div class="card"><div class="kicker">Truthful research</div><h3>Honest reporting</h3><p>I research honestly and report what the sources actually show. No fabricated, rearranged, or misrepresented records. Facts are distinguished from interpretations from open questions.</p></div>
@@ -16,6 +16,6 @@ Sepia Research operates by a set of professional-genealogy ethical principles. T
   <div class="card"><div class="kicker">Scope</div><h3>No overreach</h3><p>No private-investigator services, surveillance, skip-tracing, legal advice, forensic genetic genealogy, or claims of certification. Licensed or credentialed domains are referred out or declined.</p></div>
 </div>
 
-<div class="callout-status"><strong>No accreditation implied.</strong> Sepia Research is independent. Ethical principles are drawn from professional standards and applied as operating commitments — membership in APG, BCG, ICAPGen, or another body is not claimed.</div>
+<div class="callout-status"><strong>No accreditation implied.</strong> Sepia Research is independent. Ethical principles are drawn from professional standards and applied as operating commitments; membership in APG, BCG, ICAPGen, or another body is not claimed.</div>
 
 <p style="margin-top:24px"><a class="btn btn-primary" href="/contact/">Contact about a research question</a></p>

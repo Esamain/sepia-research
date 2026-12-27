@@ -15,7 +15,7 @@ This describes how Sepia Research handles information on this website and in res
 
 ### Research inquiries
 
-- Only the **information necessary** to scope and conduct research is collected — names, topic, and relevant research details you choose to share.
+- Only the **information necessary** to scope and conduct research is collected: names, topic, and relevant research details you choose to share.
 - **Do not send** DNA, medical, financial, or highly sensitive personal information in initial inquiries.
 - Client correspondence and materials are **kept confidential** and segregated from other research.
 - Materials are **retained only as long as needed**, then deleted or returned per agreement.
