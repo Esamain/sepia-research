@@ -3,3 +3,5 @@ dist/
 .DS_Store
 *.log
 *.tmp
+# Backups (pre-change snapshots) — never ship
+*.bak-*

@@ -24,11 +24,64 @@ preregistration means the plan is fixed and checkable, and the results are publi
 
 > All OSF content is public and freely accessible. No protected or client data is included.
 
-## Enriched report (PDF)
+## Successor-track refresh (2026-12-27)
 
-The PRISMA-ScR report is also available as a LuaLaTeX-rendered, enriched PDF
-(9 pages; the adopted report with Appendix A, B, and C inlined into one document;
-bookmarks, hyperlinked DOI, styled tables).
+A successor-track evidence refresh was authorized 2026-12-26/27. It updated the
+evidence layer **without changing the frozen registration** (87D6A remains the
+immutable preregistered plan; the live project p2s9w carries the refreshed files).
+
+### What the refresh added
+
+- **Re-screen (stage 2):** ASReview v1.6.6 active-learning re-screen of the frozen
+  2026-11-28 snapshot → 48 confirmed candidates (all already POL-03 appraised
+  2026-11-08, 39 high / 9 moderate); 55 rejected; 10 needs-validation records
+  adjudicated **10/10 rejected** with evidence chains (dual-LLM blind screen,
+  Cohen's κ = 0.910; frozen human screen; Tavily cross-reference).
+- **Stage-3 extraction:** 48/48 records, full-text-grounded (24 phase-2 PDF +
+  16 browser-pass PDF + 8 EuropePMC XML); 23-column matrix; 307/307 cells
+  verified verbatim in source; no fabricated cells (blanks = unknowns); sparse
+  records flagged honestly (C0032, C0056, C0066, C0108, C0111).
+- **Stage-4 synthesis refresh:** narrative updated with the fulltext evidence
+  (SQ1–SQ7), the Ciste Riagáin / Síol Riagáin operating standard, limitations,
+  and the RAISE v4 / trAIce AI-transparency appendix. Coverage gate met
+  (48/48 fulltext — not abstract-only); extraction confidence 0.0 (unmeasured,
+  per protocol — no overclaiming).
+
+### Refreshed reports (2026-12-27)
+
+The narrative synthesis and the PRISMA-ScR report were refreshed on 2026-12-27
+with the fulltext-grounded evidence. Both are rendered here as PDFs.
+
+<div class="pdf-embed">
+  <iframe src="/assets/SYNTHESIS_REFRESH_20261227.pdf"
+          title="Synthesis refresh (2026-12-27)"
+          loading="lazy"
+          style="width:100%; height:80vh; border:1px solid #C9CDD4; border-radius:4px; background:#fff;"
+          aria-label="Embedded PDF of the synthesis refresh"></iframe>
+</div>
+
+<div class="pdf-embed">
+  <iframe src="/assets/PRISMA_SCR_REPORT_20261227.pdf"
+          title="PRISMA-ScR report refresh (2026-12-27)"
+          loading="lazy"
+          style="width:100%; height:80vh; border:1px solid #C9CDD4; border-radius:4px; background:#fff;"
+          aria-label="Embedded PDF of the PRISMA-ScR report refresh"></iframe>
+</div>
+
+### Records (deliverables, on OSF project p2s9w)
+
+The machine-readable records behind the refresh are public on the OSF project
+(<a href="https://osf.io/p2s9w/" rel="noopener">osf.io/p2s9w</a>):
+
+- Synthesis refresh (Markdown)
+- PRISMA-ScR report refresh (Markdown)
+- RAISE v4 / trAIce appendix (Markdown)
+- Cross-theme tallies (JSON, 48 records)
+
+## Adopted baseline report (2026-11-08, unchanged)
+
+The originally adopted PRISMA-ScR report (2026-11-08, LuaLaTeX-rendered
+2026-11-30) remains the frozen baseline and is preserved below.
 
 <div class="pdf-embed">
   <iframe src="/assets/PRISMA_SCR_REPORT_LUALATEX_20261130.pdf"
@@ -37,13 +90,14 @@ bookmarks, hyperlinked DOI, styled tables).
           style="width:100%; height:80vh; border:1px solid #C9CDD4; border-radius:4px; background:#fff;"
           aria-label="Embedded PDF of the PRISMA-ScR report"></iframe>
 </div>
-<p class="muted"><a href="/assets/PRISMA_SCR_REPORT_LUALATEX_20261130.pdf" download>Download the PDF</a> (opens in your browser / PDF reader)</p>
+<p class="muted"><a href="/assets/PRISMA_SCR_REPORT_LUALATEX_20261130.pdf" download>Download the baseline PDF</a> (opens in your browser / PDF reader)</p>
 
 ### Naming note
 
 This report describes the operating standard for the research systems behind Sepia Research.
 Those systems were renamed on 2026-11-30: **ERIS → Ciste Riagáin** and **GIS → Síol Riagáin**
 (the Irish: *Ciste Riagáin* — Reagan's archive/chest; *Síol Riagáin* — Reagan's seed/lineage).
-The report's wording predates that adoption and has been preserved unchanged; references to
-"ERIS/GIS" in the text mean the same systems now published as Ciste Riagáin / Síol Riagáin.
-
+The 2026-11-08 report's wording predates that adoption and has been preserved unchanged; references
+to "ERIS/GIS" in the text mean the same systems now published as Ciste Riagáin / Síol Riagáin.
+All 2026-12-27 refresh text uses the current names; the legacy `eris_gis_relevance` column name is
+retained only as historical schema.
