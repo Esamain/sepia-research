@@ -1,7 +1,7 @@
 ---
 layout: page.njk
 title: Services
-lede: The Focused Genealogy & Historical Research Assessment — one bounded question, documented from primary sources, with an honest answer you can check.
+lede: "The Focused Genealogy & Historical Research Assessment: one bounded question, documented from primary sources, with an honest answer you can check."
 ---
 ## The Focused Genealogy &amp; Historical Research Assessment
 
@@ -12,11 +12,11 @@ This proposed initial service is a **fixed-scope assessment** for a **single bou
 ### What a focused assessment includes
 
 <ul class="ticklist">
-<li><strong>Research plan</strong> — a written plan with the question, geographic/date boundaries, and likely sources.</li>
-<li><strong>Source &amp; search log</strong> — what was searched, when, and what was found or not found.</li>
-<li><strong>Evidence comparison</strong> — records compared, dates and relationships checked, chronology reconstructed.</li>
-<li><strong>Findings report</strong> — human-reviewed findings with citations and competing interpretations.</li>
-<li><strong>Unresolved &amp; next steps</strong> — an honest section on what the record does and doesn't support.</li>
+<li><strong>Research plan.</strong> A written plan with the question, geographic/date boundaries, and likely sources.</li>
+<li><strong>Source &amp; search log.</strong> What was searched, when, and what was found or not found.</li>
+<li><strong>Evidence comparison.</strong> Records compared, dates and relationships checked, chronology reconstructed.</li>
+<li><strong>Findings report.</strong> Human-reviewed findings with citations and competing interpretations.</li>
+<li><strong>Unresolved &amp; next steps.</strong> An honest section on what the record does and doesn't support.</li>
 </ul>
 
 ### What it does not include (initially)
@@ -31,7 +31,7 @@ This proposed initial service is a **fixed-scope assessment** for a **single bou
 </ul>
 
 <div class="callout-status">
-  <strong>Discovery phase.</strong> This service is being prepared and rehearsed with care before it opens to bookings. Availability is <strong>not yet open</strong> — the evidence standards apply from day one.
+  <strong>Discovery phase.</strong> This service is being prepared and rehearsed with care before it opens to bookings. Availability is <strong>not yet open</strong>: the evidence standards apply from day one.
 </div>
 
 <div class="section-head" style="margin-top:36px"><h2>Who might commission this</h2></div>
@@ -39,7 +39,7 @@ This proposed initial service is a **fixed-scope assessment** for a **single bou
   <div class="card"><div class="kicker">Kinds of questions</div><p>A descendant researcher's brick wall · a family story to test · a record that doesn't add up · an event that needs chronological reconstruction · a place or institution's history.</p></div>
   <div class="card"><div class="kicker">Deliverables</div><p>Research plan · source/search log · evidence comparison · findings report · unresolved/next-steps. Delivered in your preferred format once agreed.</p></div>
   <div class="card"><div class="kicker">Sourcing</div><p>Public historical &amp; genealogical records, lawful repository access, document discovery, and archival research within an agreed scope.</p></div>
-  <div class="card"><div class="kicker">Scope discipline</div><p>Every engagement is bounded by an agreed research question, location, time period, and source set — reviewed before work begins.</p></div>
+  <div class="card"><div class="kicker">Scope discipline</div><p>Every engagement is bounded by an agreed research question, location, time period, and source set, reviewed before work begins.</p></div>
 </div>
 
 <p style="margin-top:26px"><a class="btn btn-secondary" href="/process/">See the process</a> <a class="btn btn-primary" href="/contact/">Discuss your question</a></p>
