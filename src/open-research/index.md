@@ -6,7 +6,7 @@ lede: The research methodology and materials behind Sepia Research are preregist
 ## Preregistered methodology
 
 The study design, protocol, screening, and analysis plan for the research program behind
-Sepia Research are preregistered publicly — frozen, time-stamped, and never silently changed.
+Sepia Research are preregistered publicly: frozen, time-stamped, and never silently changed.
 
 - **Registration (frozen):** `10.17605/OSF.IO/87D6A` → <a href="https://osf.io/87d6a/" rel="noopener">osf.io/87d6a</a>
 - **Project (living components &amp; files):** <a href="https://osf.io/p2s9w/" rel="noopener">osf.io/p2s9w</a>
@@ -18,8 +18,8 @@ Sepia Research are preregistered publicly — frozen, time-stamped, and never si
 - Supporting data &amp; materials
 
 ### Why open
-Transparency is part of the practice: the same standards we apply to client research —
-traceable sources, honest uncertainty, no overclaiming — apply to our own research. Open
+Transparency is part of the practice: the same standards we apply to client research
+traceable sources, honest uncertainty, no overclaiming, apply to our own research. Open
 preregistration means the plan is fixed and checkable, and the results are public.
 
 > All OSF content is public and freely accessible. No protected or client data is included.
@@ -44,14 +44,14 @@ immutable preregistered plan; the live project p2s9w carries the refreshed files
 - **Stage-4 synthesis refresh:** narrative updated with the fulltext evidence
   (SQ1–SQ7), the Ciste Riagáin / Síol Riagáin operating standard, limitations,
   and the RAISE v4 / trAIce AI-transparency appendix. Coverage gate met
-  (48/48 fulltext — not abstract-only); extraction confidence 0.0 (unmeasured,
-  per protocol — no overclaiming).
+  (48/48 fulltext, not abstract-only); extraction confidence 0.0 (unmeasured,
+  per protocol, no overclaiming).
 
 ## Research report — refresh (2026-12-27)
 
-The complete research report for the successor-track refresh — narrative synthesis
-(SQ1–SQ7), PRISMA-ScR reporting, and the RAISE v4 / trAIce AI-transparency appendix —
-is combined into one document and rendered below.
+The complete research report for the successor-track refresh, combining the narrative
+synthesis (SQ1–SQ7), the PRISMA-ScR reporting, and the RAISE v4 / trAIce AI-transparency
+appendix, is combined into one document and rendered below.
 
 <div class="pdf-embed">
   <iframe src="/assets/RESEARCH_REPORT_REFRESH_20261227.pdf"
