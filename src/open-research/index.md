@@ -1,1 +1,94 @@
-LS0tCmxheW91dDogcGFnZS5uamsKdGl0bGU6IE9wZW4gUmVzZWFyY2gKbGVkZTogVGhl\nIHJlc2VhcmNoIG1ldGhvZG9sb2d5IGFuZCBtYXRlcmlhbHMgYmVo\naW5kIFNlcGlhIFJlc2VhcmNoIGFyZSBwcmVyZWdpc3RlcmVkIGFuZCBzaGFy\nZWQgb3Blbmx5IHRocm91Z2ggdGhlIE9wZW4gU2NpZW5jZSBGcmFtZXdvcmsg\nKE9TRikuCi0tLQojIyBQcmVyZWdpc3RlcmVkIG1ldGhvZG9sb2d5CgpUaGUg\nc3R1ZHkgZGVzaWduLCBwcm90b2NvbCwgc2NyZWVuaW5nLCBhbmQgYW5hbHlz\naXMgcGxhbiBmb3IgdGhlIHJlc2VhcmNoIHByb2dyYW0gYmVoaW5kClNlcGlh\nIFJlc2VhcmNoIGFyZSBwcmVyZWdpc3RlcmVkIHB1YmxpY2x5OiBmcm96ZW4s\nIHRpbWUtc3RhbXBlZCwgYW5kIG5ldmVyIHNpbGVudGx5IGNoYW5nZWQuCgot\nICoqUmVnaXN0cmF0aW9uIChmcm96ZW4pOioqIGAxMC4xNzYwNS9PU0YuSU8v\nODdENkFgIOKGkiA8YSBocmVmPSJodHRwczovL29zZi5pby84N2Q2YS8iIHJl\nbD0ibm9vcGVuZXIiPm9zZi5pby84N2Q2YTwvYT4KLSAqKlByb2plY3QgKGxp\ndmluZyBjb21wb25lbnRzICZhbXA7IGZpbGVzKToqKiA8YSBocmVmPSJodHRw\nczovL29zZi5pby9wMnM5dy8iIHJlbD0ibm9vcGVuZXIiPm9zZi5pby9wMnM5\ndzwvYT4KCiMjIyBXaGF0IGlzIHJlZ2lzdGVyZWQKLSBSZXNlYXJjaCBwcm90\nb2NvbCAmYW1wOyBtZXRob2RzCi0gU2NyZWVuaW5nIGFuZCBhbmFseXNpcyBw\nbGFuCi0gRGVsaXZlcmFibGVzIChyZXBvcnRzLCBzeW50aGVzaXMsIGFwcGVu\nZGljZXMpCi0gU3VwcG9ydGluZyBkYXRhICZhbXA7IG1hdGVyaWFscwoKIyMj\nIFdoeSBvcGVuClRyYW5zcGFyZW5jeSBpcyBwYXJ0IG9mIHRoZSBwcmFjdGlj\nZTogdGhlIHNhbWUgc3RhbmRhcmRzIHdlIGFwcGx5IHRvIGNsaWVudCByZXNl\nYXJjaAp0cmFjZWFibGUgc291cmNlcywgaG9uZXN0IHVuY2VydGFpbnR5LCBu\nbyBvdmVyY2xhaW1pbmcsIGFwcGx5IHRvIG91ciBvd24gcmVzZWFyY2guIE9w\nZW4KcHJlcmVnaXN0cmF0aW9uIG1lYW5zIHRoZSBwbGFuIGlzIGZpeGVkIGFu\nZCBjaGVja2FibGUsIGFuZCB0aGUgcmVzdWx0cyBhcmUgcHVibGljLgoKPiBB\nbGwgT1NGIGNvbnRlbnQgaXMgcHVibGljIGFuZCBmcmVlbHkgYWNjZXNzaWJs\nZS4gTm8gcHJvdGVjdGVkIG9yIGNsaWVudCBkYXRhIGlzIGluY2x1ZGVkLgoK\nIyMgU3VjY2Vzc29yLXRyYWNrIHJlZnJlc2ggKDIwMjYtMTItMjcpCgpBIHN1\nY2Nlc3Nvci10cmFjayBldmlkZW5jZSByZWZyZXNoIHdhcyBhdXRob3JpemVk\nIDIwMjYtMTItMjYvMjcuIEl0IHVwZGF0ZWQgdGhlCmV2aWRlbmNlIGxheWVy\nICoqd2l0aG91dCBjaGFuZ2luZyB0aGUgZnJvemVuIHJlZ2lzdHJhdGlvbioq\nICg4N0Q2QSByZW1haW5zIHRoZQppbW11dGFibGUgcHJlcmVnaXN0ZXJlZCBw\nbGFuOyB0aGUgbGl2ZSBwcm9qZWN0IHAyczl3IGNhcnJpZXMgdGhlIHJlZnJl\nc2hlZCBmaWxlcykuCgojIyMgV2hhdCB0aGUgcmVmcmVzaCBhZGRlZAoKLSAq\nKlJlLXNjcmVlbiAoc3RhZ2UgMik6KiogQVNSZXZpZXcgdjEuNi42IGFjdGl2\nZS1sZWFybmluZyByZS1zY3JlZW4gb2YgdGhlIGZyb3plbgogIDIwMjYtMTEt\nMjggc25hcHNob3Qg4oaSIDQ4IGNvbmZpcm1lZCBjYW5kaWRhdGVzIChhbGwg\nYWxyZWFkeSBQT0wtMDMgYXBwcmFpc2VkCiAgMjAyNi0xMS0wOCwgMzkgaGln\naCAvIDkgbW9kZXJhdGUpOyA1NSByZWplY3RlZDsgMTAgbmVlZHMtdmFsaWRh\ndGlvbiByZWNvcmRzCiAgYWRqdWRpY2F0ZWQgKioxMC8xMCByZWplY3RlZCoq\nIHdpdGggZXZpZGVuY2UgY2hhaW5zIChkdWFsLUxMTSBibGluZCBzY3JlZW4s\nCiAgQ29oZW4ncyDOuiA9IDAuOTA3OyBmcm96ZW4gaHVtYW4gc2NyZWVuOyBU\nYXZpbHkgY3Jvc3MtcmVmZXJlbmNlKS4KLSAqKlN0YWdlLTMgZXh0cmFjdGlv\nbjoqKiA0OC80OCByZWNvcmRzIGV4dHJhY3Rpb24tdmVyaWZpZWQgaW4gc291\ncmNlIChgdmVyaWZpZWRfaW5fdGV4dGApOwogIGZ1bGwtdGV4dCBhcnRpZmFj\ndHMgZm9yIDI0IChwaGFzZS0yIHRleHQgc2V0OyBicm93c2VyLXBhc3MgYW5k\nIEV1cm9wZVBdQwogIHN1YnNldHMgb3ZlcmxhcCB0aGF0IHNldCk7IDIzLWNv\nbHVtbiBtYXRyaXg7IDMwNy8zMDcgY2VsbHMKICB2ZXJpZmllZCB2ZXJiYXRp\nbSBpbiBzb3VyY2U7IG5vIGZhYnJpY2F0ZWQgY2VsbHMgKGJsYW5rcyA9IHVu\na25vd25zKTsgc3BhcnNlCiAgcmVjb3JkcyBmbGFnZ2VkIGhvbmVzdGx5IChD\nMDAzMiwgQzAwNTYsIEMwMDY2LCBDMDEwOCwgQzAxMTEpLgotICoqU3RhZ2Ut\nNCBzeW50aGVzaXMgcmVmcmVzaDoqKiBuYXJyYXRpdmUgdXBkYXRlZCB3aXRo\nIHRoZSBmdWxsdGV4dCBldmlkZW5jZQogIChTUTHigJNTUTcpLCB0aGUgQ2lz\ndGUgUmlhZ8Ohw61uIC8gU8Otb2wgUmlhZ8Ohw61uIG9wZXJhdGluZyBzdGFu\nZGFyZCwgbGltaXRhdGlvbnMsCiAgYW5kIHRoZSBSQUlTRSB2NCAvIHRyQUlj\nZSBBSS10cmFuc3BhcmVuY3kgYXBwZW5kaXguIENvdmVyYWdlIG5vdGU6IGZ1\nbGwtdGV4dCBhcnRpZmFjdHMgZm9yIDI0LzQ4CiAgKGJyb3dzZXItcGFzcyBh\nbmQgRXVyb3BlUENNIG92ZXJsYXAgdGhlIHBoYXNlLTIgc2V0KTsgYWxsIDQ4\nIHJvd3MgdmVyaWZpZWQgaW4gc291cmNlIHRleHQuCiAgRXh0cmFjdGlvbiBj\nb25maWRlbmNlIDAuMCAodW5tZWFzdXJlZCwKICBwZXIgcHJvdG9jb2wsIG5v\nIG92ZXJjbGFpbWluZykuCgojIyBSZXNlYXJjaCByZXBvcnQg4oCUIHJlZnJl\nc2ggKDIwMjYtMTItMjcpCgpUaGUgY29tcGxldGUgcmVzZWFyY2ggcmVwb3J0\nIGZvciB0aGUgc3VjY2Vzc29yLXRyYWNrIHJlZnJlc2gsIGNvbWJpbmluZyB0\naGUgbmFycmF0aXZlCnN5bnRoZXNpcyAoU1Ex4oCTU1E3KSwgdGhlIFBSSVNN\nQS1TY1IgcmVwb3J0aW5nLCBhbmQgdGhlIFJBSVNFLHY0IC8gdHJBSWNlCiBB\nSS10cmFuc3BhcmVuY3kgYXBwZW5kaXgsIGlzIGNvbWJpbmVkIGludG8gb25l\nIGRvY3VtZW50IGFuZCByZW5kZXJlZCBiZWxvdy4KCjxkaXYgY2xhc3M9InBk\nZi1lbWJlZCI+CiAgPGlmcmFtZSBzcmM9Ii9hc3NldHMvUkVTRUFSQ0hfUkVQ\nT1JUX1JFRlJFU0hfMjAyNjEyMjcucGRmIgogICAgICAgICAgdGl0bGU9IlJl\nc2VhcmNoIHJlcG9ydCDigJQgc3VjY2Vzc29yLXRyYWNrIHJlZnJlc2ggKDIw\nMjYtMTItMjcpLCB3aXRoIEZpZ3VyZSAxIChQUklTTUEgZmxvdykiCiAgICAg\nICAgICBsb2FkaW5nPSJsYXp5IgogICAgICAgICAgc3R5bGU9IndpZHRoOjEw\nMCU7IGhlaWdodDo4MHZoOyBib3JkZXI6MXB4IHNvbGlkICNDOUNERDQ7IGJv\ncmRlci1yYWRpdXM6NHB4OyBiYWNrZ3JvdW5kOiNmZmY7IgogICAgICAgICAg\nYXJpYS1sYWJlbD0iRW1iZWRkZWQgUERGIG9mIHRoZSByZXNlYXJjaCByZXBv\ncnQgcmVmcmVzaCAod2l0aCBGaWd1cmUgMTogUFJJU01BIGZsb3cpIj48L2lm\ncmFtZT4KPC9kaXY+CjxwIGNsYXNzPSJtdXRlZCI+PGEgaHJlZj0iL2Fzc2V0\ncy9SRVNFQVJDSF9SRVBPUlRfUkVGUkVTSF8yMDI2MTIyNy5wZGYiIGRvd25s\nb2FkPkRvd25sb2FkIHRoZSByZXBvcnQgKFBERik8L2E+IChvcGVucyBpbiB5\nb3VyIGJyb3dzZXIgLyBQREYgcmVhZGVyKSDCtyA8YSBocmVmPSIvYXNzZXRz\nL1JFU0VBUkNIX1JFUE9SVF9SRUZSRVNIXzIwMjYxMjI3X2VzTEFUQU0ucGRm\nIiBkb3dubG9hZD5WZXJzacOzbiBlbiBlc3Bhw7FvbCAoUERGKTwvYT48L3A+\nCgojIyMgUmVjb3JkcyAoZGVsaXZlcmFibGVzLCBvbiBPU0YgcHJvamVjdCBw\nMnM5dykKClRoZSBpbmRpdmlkdWFsIG1hY2hpbmUtcmVhZGFibGUgcmVjb3Jk\ncyBiZWhpbmQgdGhlIHJlZnJlc2ggYXJlIHB1YmxpYyBvbiB0aGUgT1NGCnBy\nb2plY3QgKDxhIGhyZWY9Imh0dHBzOi8vb3NmLmlvL3Ayczl3LyIgcmVsPSJu\nb29wZW5lciI+b3NmLmlvL3Ayczl3PC9hPik6CgotIDxhIGhyZWY9Imh0dHBz\nOi8vb3NmLmlvL2Rvd25sb2FkLzZiMzFkOGRiYjkxYjQ2YTRmNmJlZDYvIiBy\nZWw9Im5vb3BlbmVyIj5Db21iaW5lZCByZXNlYXJjaCByZXBvcnQg4oCUIHJl\nZnJlc2ggKE1hcmtkb3duICsgUERGLCBFTik8L2E+CgotIDxhIGhyZWY9Imh0\ndHBzOi8vb3NmLmlvL2Rvd25sb2FkLzZiMzFkOGU1OGNhMzEzY2JlOTZiYmQ4\nZC8iIHJlbD0ibm9vcGVuZXIiPkNvbWJpbmVkIHJlc2VhcmNoIHJlcG9ydCDi\ngJQgcmVmcmVzaCAoUERGLCBTcGFuaXNoKTwvYT4KLSA8YSBocmVmPSJodHRw\nczovL29zZi5pby9kb3dubG9hZC82YjMyYTZjNjdjNDY2ZTlmNGFhZWQ4NDEv\nIiByZWw9Im5vb3BlbmVyIj5TeW50aGVzaXMgcmVmcmVzaCAoTWFya2Rvd24p\nPC9hPgotIDxhIGhyZWY9Imh0dHBzOi8vb3NmLmlvL2Rvd25sb2FkLzZiMzJh\nNmJkMzc0ZjgxNWFlYzhkODFhZi8iIHJlbD0ibm9vcGVuZXIiPlBSSVNNQS1T\nY1IgcmVwb3J0IHJlZnJlc2ggKE1hcmtkb3duKTwvYT4KLSA8YSBocmVmPSJo\ndHRwczovL29zZi5pby9kb3dubG9hZC82YjMyYTZjMjMyZmYxZWM3YmMzMmZh\nOC8iIHJlbD0ibm9vcGVuZXIiPlJBSVNlIHY0IC8gdHJBSWNlIGFwcGVuZGl4\nIChNYXJrZG93bik8L2E+Ci0gPGEgaHJlZj0iaHR0cHM6Ly9vc2YuaW8vZG93\nbmxvYWQvNmIzMmE2Y2FkOTZmNjA1ZmEwYWU1NTI2LyIgcmVsPSJub29wZW5l\nciI+Q3Jvc3MtdGhlbWUgdGFsbGllcyAoSVNPTiwgNDggcmVjb3Jkcyk8L2E+\nCi0gPGEgaHJlZj0iL2Fzc2V0cy9QUklTTUFfRkxPV19ESUFHUkFNXzIwMjYx\nMjI3LnN2ZyIgZG93bmxvYWQ+UFJJU01BIGZsb3cgZGlhZ3JhbSDigJQgdXBk\nYXRlZCAoU1ZHKTwvYT4gwrcgPGEgaHJlZj0iL2Fzc2V0cy9QUklTTUFfRkxP\nV19ESUFHUkFNXzIwMjYxMjI3X2VzTEFUQU0uc3ZnIiBkb3dubG9hZD5lbiBl\nc3Bhw7FvbCAoU1ZHKTwvYT4KCiMjIEFkb3B0ZWQgYmFzZWxpbmUgKDIwMjYt\nMTEtMDgsIHVuY2hhbmdlZCkKClRoZSBvcmlnaW5hbGx5IGFkb3B0ZWQgUFJJ\nU01BLVNjUiByZXBvcnQgKDIwMjYtMTEtMDgsIEx1YUxhVGVYLXJlbmRlcmVk\nIDIwMjYtMTEtMzApCnJlbWFpbnMgdGhlIGZyb3plbiBiYXNlbGluZSBhbmQg\naXMgcHJlc2VydmVkLiA8YSBocmVmPSIvYXNzZXRzL1BSSVNNQV9TQ1JfUkVQ\nT1JUX0xVQUxBVEVYXzIwMjYxMTMwLnBkZiI+RG93bmxvYWQgdGhlIGJhc2Vs\naW5lIFBERjwvYT4uCgojIyMgTmFtaW5nIG5vdGUKClRoaXMgcmVwb3J0IGRl\nc2NyaWJlcyB0aGUgb3BlcmF0aW5nIHN0YW5kYXJkIGZvciB0aGUgcmVzZWFy\nY2ggc3lzdGVtcyBiZWhpbmQgU2VwaWEgUmVzZWFyY2guClRob3NlIHN5c3Rl\nbXMgd2VyZSByZW5hbWVkIG9uIDIwMjYtMTEtMzA6ICoqRVJJUyDihpIgQ2lz\ndGUgUmlhZ8Ohw6luKiogYW5kICoqR0lTIOKGkiBTw61vbCBSaWFnw6HDqW4q\nKgoodGhlIElyaXNoOiAqQ2lzdGUgUmlhZ8Ohw6luKiog4oCSIFJlYWdhbidz\nIGFyY2hpdmUvY2hlc3Q7ICpTw61vbCBSaWFnw6HDqW4qIOKAkiBSZWFnYW4n\ncyBzZWVkL2xpbmVhZ2UpLgpUaGUgMjAyNi0xMS0wOCByZXBvcnQncyB3b3Jk\naW5nIHByZWRhdGVzIHRoYXQgYWRvcHRpb24gYW5kIGhhcyBiZWVuIHByZXNl\ncnZlZCB1bmNoYW5nZWQ7IHJlZmVyZW5jZXMKdG8gIkVSSVMvR0lTIiBpbiB0\naGUgdGV4dCBtZWFuIHRoZSBzYW1lIHN5c3RlbXMgbm93IHB1Ymxpc2hlZCBh\ncyBDaXN0ZSBSaWFnw6HDqW4gLyBTw61vbCBSaWFnw6HDqW4uCkFsbCAyMDI2\nLTEyLTI3IHJlZnJlc2ggdGV4dCB1c2VzIHRoZSBjdXJyZW50IG5hbWVzOyB0\naGUgbGVnYWN5IGBlcmlzX2dpc19yZWxldmFuY2VgIGNvbHVtbiBuYW1lIGlz\nCnJldGFpbmVkIG9ubHkgYXMgaGlzdG9yaWNhbCBzY2hlbWEuCg==
+---
+layout: page.njk
+title: Open Research
+lede: The research methodology and materials behind Sepia Research are preregistered and shared openly through the Open Science Framework (OSF).
+---
+## Preregistered methodology
+
+The study design, protocol, screening, and analysis plan for the research program behind
+Sepia Research are preregistered publicly: frozen, time-stamped, and never silently changed.
+
+- **Registration (frozen):** `10.17605/OSF.IO/87D6A` → <a href="https://osf.io/87d6a/" rel="noopener">osf.io/87d6a</a>
+- **Project (living components &amp; files):** <a href="https://osf.io/p2s9w/" rel="noopener">osf.io/p2s9w</a>
+
+### What is registered
+- Research protocol &amp; methods
+- Screening and analysis plan
+- Deliverables (reports, synthesis, appendices)
+- Supporting data &amp; materials
+
+### Why open
+Transparency is part of the practice: the same standards we apply to client research
+traceable sources, honest uncertainty, no overclaiming, apply to our own research. Open
+preregistration means the plan is fixed and checkable, and the results are public.
+
+> All OSF content is public and freely accessible. No protected or client data is included.
+
+## Successor-track refresh (2026-12-27)
+
+A successor-track evidence refresh was authorized 2026-12-26/27. It updated the
+evidence layer **without changing the frozen registration** (87D6A remains the
+immutable preregistered plan; the live project p2s9w carries the refreshed files).
+
+### What the refresh added
+
+- **Re-screen (stage 2):** ASReview v1.6.6 active-learning re-screen of the frozen
+  2026-11-28 snapshot → 48 confirmed candidates (all already POL-03 appraised
+  2026-11-08, 39 high / 9 moderate); 55 rejected; 10 needs-validation records
+  adjudicated **10/10 rejected** with evidence chains (dual-LLM blind screen,
+  Cohen's κ = 0.907; frozen human screen; Tavily cross-reference).
+- **Stage-3 extraction:** 48/48 records extraction-verified in source (`verified_in_text`);
+  full-text artifacts for 24 (phase-2 text set; browser-pass and EuropeP]C
+  subsets overlap that set); 23-column matrix; 307/307 cells
+  verified verbatim in source; no fabricated cells (blanks = unknowns); sparse
+  records flagged honestly (C0032, C0056, C0066, C0108, C0111).
+- **Stage-4 synthesis refresh:** narrative updated with the fulltext evidence
+  (SQ1–SQ7), the Ciste Riagáín / Síol Riagáín operating standard, limitations,
+  and the RAISE v4 / trAIce AI-transparency appendix. Coverage note: full-text artifacts for 24/48
+  (browser-pass and EuropePCM overlap the phase-2 set); all 48 rows verified in source text.
+  Extraction confidence 0.0 (unmeasured,
+  per protocol, no overclaiming).
+
+## Research report — refresh (2026-12-27)
+
+The complete research report for the successor-track refresh, combining the narrative
+synthesis (SQ1–SQ7), the PRISMA-ScR reporting, and the RAISE,v4 / trAIce
+ AI-transparency appendix, is combined into one document and rendered below.
+
+<div class="pdf-embed">
+  <iframe src="/assets/RESEARCH_REPORT_REFRESH_20261227.pdf"
+          title="Research report — successor-track refresh (2026-12-27), with Figure 1 (PRISMA flow)"
+          loading="lazy"
+          style="width:100%; height:80vh; border:1px solid #C9CDD4; border-radius:4px; background:#fff;"
+          aria-label="Embedded PDF of the research report refresh (with Figure 1: PRISMA flow)"></iframe>
+</div>
+<p class="muted"><a href="/assets/RESEARCH_REPORT_REFRESH_20261227.pdf" download>Download the report (PDF)</a> (opens in your browser / PDF reader) · <a href="/assets/RESEARCH_REPORT_REFRESH_20261227_esLATAM.pdf" download>Versión en español (PDF)</a></p>
+
+### Records (deliverables, on OSF project p2s9w)
+
+The individual machine-readable records behind the refresh are public on the OSF
+project (<a href="https://osf.io/p2s9w/" rel="noopener">osf.io/p2s9w</a>):
+
+- <a href="https://osf.io/download/6b31d8dbb91b46a4f6bed6/" rel="noopener">Combined research report — refresh (Markdown + PDF, EN)</a>
+
+- <a href="https://osf.io/download/6b31d8e58ca313cbe96bbd8d/" rel="noopener">Combined research report — refresh (PDF, Spanish)</a>
+- <a href="https://osf.io/download/6b32a6c67c466e9f4aaed841/" rel="noopener">Synthesis refresh (Markdown)</a>
+- <a href="https://osf.io/download/6b32a6bd374f815aec8d81af/" rel="noopener">PRISMA-ScR report refresh (Markdown)</a>
+- <a href="https://osf.io/download/6b32a6c232ff1ec7bc32fa8/" rel="noopener">RAISe v4 / trAIce appendix (Markdown)</a>
+- <a href="https://osf.io/download/6b32a6cad96f605fa0ae5526/" rel="noopener">Cross-theme tallies (ISON, 48 records)</a>
+- <a href="/assets/PRISMA_FLOW_DIAGRAM_20261227.svg" download>PRISMA flow diagram — updated (SVG)</a> · <a href="/assets/PRISMA_FLOW_DIAGRAM_20261227_esLATAM.svg" download>en español (SVG)</a>
+
+## Adopted baseline (2026-11-08, unchanged)
+
+The originally adopted PRISMA-ScR report (2026-11-08, LuaLaTeX-rendered 2026-11-30)
+remains the frozen baseline and is preserved. <a href="/assets/PRISMA_SCR_REPORT_LUALATEX_20261130.pdf">Download the baseline PDF</a>.
+
+### Naming note
+
+This report describes the operating standard for the research systems behind Sepia Research.
+Those systems were renamed on 2026-11-30: **ERIS → Ciste Riagáén** and **GIS → Síol Riagáén**
+(the Irish: *Ciste Riagáén** ‒ Reagan's archive/chest; *Síol Riagáén* ‒ Reagan's seed/lineage).
+The 2026-11-08 report's wording predates that adoption and has been preserved unchanged; references
+to "ERIS/GIS" in the text mean the same systems now published as Ciste Riagáén / Síol Riagáén.
+All 2026-12-27 refresh text uses the current names; the legacy `eris_gis_relevance` column name is
+retained only as historical schema.
