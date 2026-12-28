@@ -19,58 +19,70 @@
 <text x="380" y="226" text-anchor="middle">confirmados 33 · needs_validation 34 · rechazados 46</text>
 <text x="380" y="243" text-anchor="middle" font-size="11" fill="#2e7d32">Decisión humana: 113 veredictos adoptados 2026-11-01</text>
 <line x1="380" y1="252" x2="380" y2="270" stroke="#555" stroke-width="1.2"/>
-<rect x="200" y="270" width="360" height="30" rx="6" fill="#f7f9fc" stroke="#2e7d32"/>
-<text x="380" y="289" text-anchor="middle">Incluidos: 67 registros → solicitud de recuperación de texto completo</text>
+<rect x="200" y="270" width="360" height="44" rx="6" fill="#f7f9fc" stroke="#2e7d32"/>
+<text x="380" y="287" text-anchor="middle">Incluidos: 67 registros → solicitud</text>
+<text x="380" y="303" text-anchor="middle">de recuperación de texto completo</text>
 <!-- Elegibilidad / texto completo -->
-<line x1="380" y1="300" x2="380" y2="318" stroke="#555" stroke-width="1.2"/>
-<rect x="150" y="318" width="460" height="118" rx="8" fill="#fff8e8" stroke="#a0620a" stroke-width="1.5"/>
-<text x="380" y="338" text-anchor="middle" font-weight="bold">Elegibilidad / texto completo (solo acceso abierto; sin evasión)</text>
-<text x="380" y="356" text-anchor="middle">Artefactos recuperados: 48</text>
-<text x="380" y="374" text-anchor="middle" font-size="12">PDF (pasada original) 24 · PDF (pasada de navegador, OA) 16 · XML JATS 8</text>
-<text x="380" y="392" text-anchor="middle">Sin artefacto de texto completo: 19 (exclusiones registradas)</text>
-<text x="380" y="410" text-anchor="middle" font-size="11" fill="#a0620a">11 OA con bloqueo por bot (recuperables por humano) · 5 con pago · 2 no resueltos NIST · 1 repositorio de herramientas</text>
-<text x="380" y="428" text-anchor="middle" font-size="11" fill="#a0620a">Decisión humana: política de recuperación aprobada; sin evasión de muros de pago</text>
+<line x1="380" y1="314" x2="380" y2="332" stroke="#555" stroke-width="1.2"/>
+<rect x="150" y="332" width="460" height="140" rx="8" fill="#fff8e8" stroke="#a0620a" stroke-width="1.5"/>
+<text x="380" y="352" text-anchor="middle" font-weight="bold">Elegibilidad / texto completo (solo acceso abierto; sin evasión)</text>
+<text x="380" y="372" text-anchor="middle">Artefactos recuperados: 48</text>
+<text x="380" y="392" text-anchor="middle" font-size="12">PDF (pasada original) 24 · PDF (pasada de navegador, OA) 16 · XML JATS 8</text>
+<text x="380" y="412" text-anchor="middle">Sin artefacto de texto completo: 19 (exclusiones registradas)</text>
+<text x="380" y="434" text-anchor="middle" font-size="11" fill="#a0620a">11 OA con bloqueo por bot (recuperables por humano) · 5 con pago ·</text>
+<text x="380" y="450" text-anchor="middle" font-size="11" fill="#a0620a">2 no resueltos NIST · 1 repositorio de herramientas</text>
+<text x="380" y="468" text-anchor="middle" font-size="11" fill="#a0620a">Decisión humana: política de recuperación aprobada; sin evasión</text>
+<text x="380" y="484" text-anchor="middle" font-size="11" fill="#a0620a">de muros de pago</text>
 <!-- Extracción -->
-<line x1="380" y1="436" x2="380" y2="454" stroke="#555" stroke-width="1.2"/>
-<rect x="150" y="454" width="460" height="76" rx="8" fill="#eef3fb" stroke="#2b4c7e" stroke-width="1.5"/>
-<text x="380" y="474" text-anchor="middle" font-weight="bold">Extracción (borrador de IA; verificado por humano)</text>
-<text x="380" y="492" text-anchor="middle">Matriz de 48 filas · 23 columnas · verified_in_text</text>
-<text x="380" y="510" text-anchor="middle" font-size="11" fill="#2b4c7e">Humano: extracción verificada; filas fundamentadas en el texto completo recuperado</text>
-<line x1="380" y1="530" x2="380" y2="548" stroke="#555" stroke-width="1.2"/>
+<line x1="380" y1="472" x2="380" y2="494" stroke="#555" stroke-width="1.2"/>
+<rect x="150" y="494" width="460" height="96" rx="8" fill="#eef3fb" stroke="#2b4c7e" stroke-width="1.5"/>
+<text x="380" y="514" text-anchor="middle" font-weight="bold">Extracción (borrador de IA; verificado por humano)</text>
+<text x="380" y="534" text-anchor="middle">Matriz de 48 filas · 23 columnas · verified_in_text</text>
+<text x="380" y="556" text-anchor="middle" font-size="11" fill="#2b4c7e">Humano: extracción verificada; filas fundamentadas</text>
+<text x="380" y="572" text-anchor="middle" font-size="11" fill="#2b4c7e">en el texto completo recuperado</text>
+<line x1="380" y1="590" x2="380" y2="610" stroke="#555" stroke-width="1.2"/>
 <!-- Valoración -->
-<rect x="150" y="548" width="460" height="86" rx="8" fill="#f3ecfb" stroke="#6a3d9a" stroke-width="1.5"/>
-<text x="380" y="568" text-anchor="middle" font-weight="bold">Valoración (MMAT+JBI; borrador con puntuación de IA; HUMANO confirmó)</text>
-<text x="380" y="586" text-anchor="middle">48/48 descriptores confirmados por humano</text>
-<text x="380" y="604" text-anchor="middle">39 altos · 9 moderados</text>
-<text x="380" y="622" text-anchor="middle" font-size="11" fill="#6a3d9a">Decisión humana: 48/48 confirmados (2026-11-04 / 2026-11-08)</text>
-<line x1="380" y1="634" x2="380" y2="652" stroke="#555" stroke-width="1.2"/>
+<rect x="150" y="610" width="460" height="86" rx="8" fill="#f3ecfb" stroke="#6a3d9a" stroke-width="1.5"/>
+<text x="380" y="630" text-anchor="middle" font-weight="bold">Valoración (MMAT+JBI; borrador de IA; HUMANO confirmó)</text>
+<text x="380" y="650" text-anchor="middle">48/48 descriptores confirmados por humano</text>
+<text x="380" y="668" text-anchor="middle">39 altos · 9 moderados</text>
+<text x="380" y="688" text-anchor="middle" font-size="11" fill="#6a3d9a">Decisión humana: 48/48 confirmados (2026-11-04 / 2026-11-08)</text>
+<line x1="380" y1="696" x2="380" y2="716" stroke="#555" stroke-width="1.2"/>
 <!-- Etapa 2 re-cribado -->
-<rect x="150" y="652" width="460" height="76" rx="8" fill="#e7f5e9" stroke="#1e6b2a" stroke-width="1.5"/>
-<text x="380" y="672" text-anchor="middle" font-weight="bold">Re-cribado de la etapa 2 (ASReview; veredictos HUMANOS 2026-12-24/27)</text>
-<text x="380" y="690" text-anchor="middle">48 confirmed_candidate · 55 rechazados · 10 needs_validation → adjudicados</text>
-<text x="380" y="708" text-anchor="middle" font-size="11" fill="#1e6b2a">Cribado ciego dual-LLM κ = 0.910 · desempate humano · veredictos POL-03 registrados</text>
-<line x1="380" y1="728" x2="380" y2="746" stroke="#555" stroke-width="1.2"/>
+<rect x="150" y="716" width="460" height="96" rx="8" fill="#e7f5e9" stroke="#1e6b2a" stroke-width="1.5"/>
+<text x="380" y="736" text-anchor="middle" font-weight="bold">Re-cribado de la etapa 2 (ASReview; veredictos humanos)</text>
+<text x="380" y="756" text-anchor="middle">48 confirmed_candidate · 55 rechazados · 10 needs_validation →</text>
+<text x="380" y="774" text-anchor="middle">adjudicados (2026-12-24/27)</text>
+<text x="380" y="796" text-anchor="middle" font-size="11" fill="#1e6b2a">Cribado ciego dual-LLM κ = 0.910 · desempate humano ·</text>
+<text x="380" y="812" text-anchor="middle" font-size="11" fill="#1e6b2a">veredictos POL-03 registrados</text>
+<line x1="380" y1="812" x2="380" y2="832" stroke="#555" stroke-width="1.2"/>
 <!-- Etapa 3 completaciones -->
-<rect x="150" y="746" width="460" height="70" rx="8" fill="#eef3fb" stroke="#2b4c7e" stroke-width="1.5"/>
-<text x="380" y="766" text-anchor="middle" font-weight="bold">Completaciones de extracción de la etapa 3 (2026-12-27)</text>
-<text x="380" y="784" text-anchor="middle">48/48 fundamentados en texto completo · 307/307 celdas verificadas palabra por palabra</text>
-<text x="380" y="802" text-anchor="middle" font-size="11" fill="#2b4c7e">8 columnas cualitativas antes escasas completadas; blancos = desconocidos</text>
-<line x1="380" y1="816" x2="380" y2="834" stroke="#555" stroke-width="1.2"/>
+<rect x="150" y="832" width="460" height="88" rx="8" fill="#eef3fb" stroke="#2b4c7e" stroke-width="1.5"/>
+<text x="380" y="852" text-anchor="middle" font-weight="bold">Completaciones de extracción de la etapa 3 (2026-12-27)</text>
+<text x="380" y="872" text-anchor="middle">48/48 fundamentados en texto completo ·</text>
+<text x="380" y="890" text-anchor="middle">307/307 celdas verificadas palabra por palabra</text>
+<text x="380" y="910" text-anchor="middle" font-size="11" fill="#2b4c7e">8 columnas cualitativas antes escasas completadas;</text>
+<text x="380" y="926" text-anchor="middle" font-size="11" fill="#2b4c7e">blancos = desconocidos</text>
+<line x1="380" y1="920" x2="380" y2="940" stroke="#555" stroke-width="1.2"/>
 <!-- Etapa 4 síntesis -->
-<rect x="150" y="834" width="460" height="70" rx="8" fill="#e8f0fe" stroke="#1a5276" stroke-width="1.5"/>
-<text x="380" y="854" text-anchor="middle" font-weight="bold">Actualización de síntesis de la etapa 4 (2026-12-27)</text>
-<text x="380" y="872" text-anchor="middle">Narrativa actualizada (SQ1–SQ7) · estándar operativo · limitaciones</text>
-<text x="380" y="890" text-anchor="middle" font-size="11" fill="#1a5276">Apéndice RAISE v4 + trAIce provisional · compuerta de cobertura cumplida (48/48 texto completo)</text>
-<line x1="380" y1="904" x2="380" y2="922" stroke="#555" stroke-width="1.2"/>
+<rect x="150" y="940" width="460" height="80" rx="8" fill="#e8f0fe" stroke="#1a5276" stroke-width="1.5"/>
+<text x="380" y="960" text-anchor="middle" font-weight="bold">Actualización de síntesis de la etapa 4 (2026-12-27)</text>
+<text x="380" y="982" text-anchor="middle">Narrativa actualizada (SQ1–SQ7) · estándar operativo ·</text>
+<text x="380" y="1000" text-anchor="middle">limitaciones</text>
+<text x="380" y="1022" text-anchor="middle" font-size="11" fill="#1a5276">Apéndice RAISE v4 + trAIce provisional · compuerta de</text>
+<text x="380" y="1038" text-anchor="middle" font-size="11" fill="#1a5276">cobertura cumplida (48/48 texto completo)</text>
+<line x1="380" y1="1020" x2="380" y2="1040" stroke="#555" stroke-width="1.2"/>
 <!-- Entregables -->
-<rect x="120" y="922" width="520" height="96" rx="8" fill="#fdf2f8" stroke="#8e1f5b" stroke-width="1.5"/>
-<text x="380" y="944" text-anchor="middle" font-weight="bold">Entregables (redactados; compuertas humanas)</text>
-<text x="380" y="964" text-anchor="middle" font-size="12">Informe PRISMA-ScR · Flujo PRISMA (este diagrama, actualizado) ·</text>
-<text x="380" y="982" text-anchor="middle" font-size="12">Apéndice RAISE v4 + trAIce provisional · Proyecto OSF p2s9w</text>
-<text x="380" y="1000" text-anchor="middle" font-size="11" fill="#8e1f5b">Humano: adopción 2026-11-08 (original) / 2026-12-27 (actualización); envío a OSF = acción humana en navegador</text>
+<rect x="120" y="1040" width="520" height="100" rx="8" fill="#fdf2f8" stroke="#8e1f5b" stroke-width="1.5"/>
+<text x="380" y="1062" text-anchor="middle" font-weight="bold">Entregables (redactados; compuertas humanas)</text>
+<text x="380" y="1084" text-anchor="middle" font-size="12">Informe PRISMA-ScR · Flujo PRISMA (actualizado) · Apéndice</text>
+<text x="380" y="1102" text-anchor="middle" font-size="12">RAISE v4 + trAIce provisional · Proyecto OSF p2s9w</text>
+<text x="380" y="1126" text-anchor="middle" font-size="11" fill="#8e1f5b">Humano: adopción 2026-11-08 (original) / 2026-12-27</text>
+<text x="380" y="1142" text-anchor="middle" font-size="11" fill="#8e1f5b">(actualización); envío a OSF = acción humana en navegador</text>
 <!-- Pie -->
-<text x="380" y="1050" text-anchor="middle" font-size="11" fill="#555">Cada decisión terminal es una decisión humana nombrada; las contribuciones de IA se registran según el Protocolo §7, entregable 4.</text>
-<text x="380" y="1066" text-anchor="middle" font-size="11" fill="#555">Sin metaanálisis. Corpus: 48 incluidos en la síntesis; 19 exclusiones de accesibilidad registradas.</text>
-<text x="380" y="1082" text-anchor="middle" font-size="11" fill="#555">Línea base congelada (2026-11-08) preservada; etapas 2-4 aditivas.</text>
+<text x="380" y="1180" text-anchor="middle" font-size="11" fill="#555">Cada decisión terminal es una decisión humana nombrada; las contribuciones de IA se registran</text>
+<text x="380" y="1196" text-anchor="middle" font-size="11" fill="#555">según el Protocolo §7, entregable 4. Sin metaanálisis.</text>
+<text x="380" y="1212" text-anchor="middle" font-size="11" fill="#555">Corpus: 48 incluidos en la síntesis; 19 exclusiones de accesibilidad registradas.</text>
+<text x="380" y="1228" text-anchor="middle" font-size="11" fill="#555">Línea base congelada (2026-11-08) preservada; etapas 2-4 aditivas.</text>
 </g>
 </svg>
