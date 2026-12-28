@@ -36,15 +36,16 @@ immutable preregistered plan; the live project p2s9w carries the refreshed files
   2026-11-28 snapshot → 48 confirmed candidates (all already POL-03 appraised
   2026-11-08, 39 high / 9 moderate); 55 rejected; 10 needs-validation records
   adjudicated **10/10 rejected** with evidence chains (dual-LLM blind screen,
-  Cohen's κ = 0.910; frozen human screen; Tavily cross-reference).
-- **Stage-3 extraction:** 48/48 records, full-text-grounded (24 phase-2 PDF +
-  16 browser-pass PDF + 8 EuropePMC XML); 23-column matrix; 307/307 cells
+  Cohen's κ = 0.907; frozen human screen; Tavily cross-reference).
+- **Stage-3 extraction:** 48/48 records extraction-verified in source (`verified_in_text`);
+  full-text artifacts for 24 (phase-2 text set; browser-pass and EuropePMC
+  subsets overlap that set); 23-column matrix; 307/307 cells
   verified verbatim in source; no fabricated cells (blanks = unknowns); sparse
   records flagged honestly (C0032, C0056, C0066, C0108, C0111).
 - **Stage-4 synthesis refresh:** narrative updated with the fulltext evidence
   (SQ1–SQ7), the Ciste Riagáin / Síol Riagáin operating standard, limitations,
-  and the RAISE v4 / trAIce AI-transparency appendix. Coverage gate met
-  (48/48 fulltext, not abstract-only); extraction confidence 0.0 (unmeasured,
+  and the RAISE v4 / trAIce AI-transparency appendix. Coverage note: full-text artifacts for 24/48 (browser-pass and EuropePMC
+  overlap the phase-2 text set); all 48 rows verified in source text; extraction confidence 0.0 (unmeasured,
   per protocol, no overclaiming).
 
 ## Research report — refresh (2026-12-27)
@@ -67,12 +68,12 @@ appendix, is combined into one document and rendered below.
 The individual machine-readable records behind the refresh are public on the OSF
 project (<a href="https://osf.io/p2s9w/" rel="noopener">osf.io/p2s9w</a>):
 
-- <a href="https://osf.io/p2s9w/" rel="noopener">Combined research report — refresh (Markdown + PDF, EN)</a>
-- <a href="https://osf.io/p2s9w/" rel="noopener">Combined research report — refresh (PDF, Spanish)</a>
-- <a href="https://osf.io/p2s9w/" rel="noopener">Synthesis refresh (Markdown)</a>
-- <a href="https://osf.io/p2s9w/" rel="noopener">PRISMA-ScR report refresh (Markdown)</a>
-- <a href="https://osf.io/p2s9w/" rel="noopener">RAISE v4 / trAIce appendix (Markdown)</a>
-- <a href="https://osf.io/p2s9w/" rel="noopener">Cross-theme tallies (JSON, 48 records)</a>
+- <a href="https://osf.io/download/6b31d8dbb91bb46a4f6bbed6/" rel="noopener">Combined research report — refresh (Markdown + PDF, EN)</a>
+- <a href="https://osf.io/download/6b31d8e58ca313cbe96bbd8d/" rel="noopener">Combined research report — refresh (PDF, Spanish)</a>
+- <a href="https://osf.io/download/6b32a6c67c466e9f4aaed841/" rel="noopener">Synthesis refresh (Markdown)</a>
+- <a href="https://osf.io/download/6b32a6bd374f815aec8d81af/" rel="noopener">PRISMA-ScR report refresh (Markdown)</a>
+- <a href="https://osf.io/download/6b32a6c232ff1ec7bc332fa8/" rel="noopener">RAISE v4 / trAIce appendix (Markdown)</a>
+- <a href="https://osf.io/download/6b32a6cad96f605fa0ae5526/" rel="noopener">Cross-theme tallies (JSON, 48 records)</a>
 - <a href="/assets/PRISMA_FLOW_DIAGRAM_20261227.svg" download>PRISMA flow diagram — updated (SVG)</a> · <a href="/assets/PRISMA_FLOW_DIAGRAM_20261227_esLATAM.svg" download>en español (SVG)</a>
 
 ## Adopted baseline (2026-11-08, unchanged)
