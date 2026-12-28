@@ -55,22 +55,25 @@ appendix, is combined into one document and rendered below.
 
 <div class="pdf-embed">
   <iframe src="/assets/RESEARCH_REPORT_REFRESH_20261227.pdf"
-          title="Research report — successor-track refresh (2026-12-27)"
+          title="Research report — successor-track refresh (2026-12-27), with Figure 1 (PRISMA flow)"
           loading="lazy"
           style="width:100%; height:80vh; border:1px solid #C9CDD4; border-radius:4px; background:#fff;"
-          aria-label="Embedded PDF of the research report refresh"></iframe>
+          aria-label="Embedded PDF of the research report refresh (with Figure 1: PRISMA flow)"></iframe>
 </div>
-<p class="muted"><a href="/assets/RESEARCH_REPORT_REFRESH_20261227.pdf" download>Download the report (PDF)</a> (opens in your browser / PDF reader)</p>
+<p class="muted"><a href="/assets/RESEARCH_REPORT_REFRESH_20261227.pdf" download>Download the report (PDF)</a> (opens in your browser / PDF reader) · <a href="/assets/RESEARCH_REPORT_REFRESH_20261227_esLATAM.pdf" download>Versión en español (PDF)</a></p>
 
 ### Records (deliverables, on OSF project p2s9w)
 
 The individual machine-readable records behind the refresh are public on the OSF
 project (<a href="https://osf.io/p2s9w/" rel="noopener">osf.io/p2s9w</a>):
 
+- <a href="https://osf.io/p2s9w/" rel="noopener">Combined research report — refresh (Markdown + PDF, EN)</a>
+- <a href="https://osf.io/p2s9w/" rel="noopener">Combined research report — refresh (PDF, Spanish)</a>
 - <a href="https://osf.io/p2s9w/" rel="noopener">Synthesis refresh (Markdown)</a>
 - <a href="https://osf.io/p2s9w/" rel="noopener">PRISMA-ScR report refresh (Markdown)</a>
 - <a href="https://osf.io/p2s9w/" rel="noopener">RAISE v4 / trAIce appendix (Markdown)</a>
 - <a href="https://osf.io/p2s9w/" rel="noopener">Cross-theme tallies (JSON, 48 records)</a>
+- <a href="/assets/PRISMA_FLOW_DIAGRAM_20261227.svg" download>PRISMA flow diagram — updated (SVG)</a> · <a href="/assets/PRISMA_FLOW_DIAGRAM_20261227_esLATAM.svg" download>en español (SVG)</a>
 
 ## Adopted baseline (2026-11-08, unchanged)
 

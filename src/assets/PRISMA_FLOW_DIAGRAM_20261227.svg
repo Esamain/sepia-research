@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="1400" viewBox="0 0 760 1400" font-family="Helvetica, Arial, sans-serif" font-size="13">
+<title>PRISMA flow — AI vs human decisions (Successor scoping review, 2026-12-27)</title>
+<desc>Flow of records through identification, screening, eligibility/full text, extraction, appraisal, synthesis. AI assists; each terminal decision is human. Updated 2026-12-27 with stage-2 ASReview re-screen, stage-3 extraction completions, stage-4 synthesis refresh.</desc>
+<rect width="760" height="1400" fill="#ffffff"/>
+<text x="380" y="28" text-anchor="middle" font-size="16" font-weight="bold">PRISMA flow — AI vs human decisions</text>
+<text x="380" y="46" text-anchor="middle" font-size="12" fill="#555">Successor scoping review (living) · current through 2026-12-27 · registration 10.17605/OSF.IO/87D6A</text>
+<g font-size="13">
+<!-- Identification -->
+<rect x="150" y="70" width="460" height="54" rx="8" fill="#eef3fb" stroke="#2b4c7e" stroke-width="1.5"/>
+<text x="380" y="90" text-anchor="middle" font-weight="bold">Identification</text>
+<text x="380" y="108" text-anchor="middle">Records identified: keyless search, 11 PRISMA-S rows (2026-11-01)</text>
+<line x1="380" y1="124" x2="380" y2="140" stroke="#555" stroke-width="1.2"/>
+<rect x="200" y="140" width="360" height="30" rx="6" fill="#f7f9fc" stroke="#2b4c7e"/>
+<text x="380" y="159" text-anchor="middle">After deduplication: 113 records</text>
+<!-- Screening -->
+<line x1="380" y1="170" x2="380" y2="188" stroke="#555" stroke-width="1.2"/>
+<rect x="150" y="188" width="460" height="64" rx="8" fill="#eef7ee" stroke="#2e7d32" stroke-width="1.5"/>
+<text x="380" y="208" text-anchor="middle" font-weight="bold">Screening (AI draft verdicts; HUMAN adopted all 113)</text>
+<text x="380" y="226" text-anchor="middle">confirmed 33 · needs_validation 34 · rejected 46</text>
+<text x="380" y="243" text-anchor="middle" font-size="11" fill="#2e7d32">Human decision: 113 verdicts adopted 2026-11-01</text>
+<line x1="380" y1="252" x2="380" y2="270" stroke="#555" stroke-width="1.2"/>
+<rect x="200" y="270" width="360" height="30" rx="6" fill="#f7f9fc" stroke="#2e7d32"/>
+<text x="380" y="289" text-anchor="middle">Included: 67 records → full-text retrieval requested</text>
+<!-- Eligibility / full text -->
+<line x1="380" y1="300" x2="380" y2="318" stroke="#555" stroke-width="1.2"/>
+<rect x="150" y="318" width="460" height="118" rx="8" fill="#fff8e8" stroke="#a0620a" stroke-width="1.5"/>
+<text x="380" y="338" text-anchor="middle" font-weight="bold">Eligibility / full text (open-access only; no bypass)</text>
+<text x="380" y="356" text-anchor="middle">Artifacts retrieved: 48</text>
+<text x="380" y="374" text-anchor="middle" font-size="12">PDF (original pass) 24 · PDF (browser pass, OA) 16 · JATS XML 8</text>
+<text x="380" y="392" text-anchor="middle">No full-text artifact: 19 (recorded exclusions)</text>
+<text x="380" y="410" text-anchor="middle" font-size="11" fill="#a0620a">11 bot-gated OA (human-retrievable) · 5 paywalled · 2 NIST-unresolved · 1 tool repo</text>
+<text x="380" y="428" text-anchor="middle" font-size="11" fill="#a0620a">Human decision: retrieval policy approved; no paywall bypass</text>
+<!-- Extraction -->
+<line x1="380" y1="436" x2="380" y2="454" stroke="#555" stroke-width="1.2"/>
+<rect x="150" y="454" width="460" height="76" rx="8" fill="#eef3fb" stroke="#2b4c7e" stroke-width="1.5"/>
+<text x="380" y="474" text-anchor="middle" font-weight="bold">Extraction (AI draft; human verified)</text>
+<text x="380" y="492" text-anchor="middle">48-row matrix · 23 columns · verified_in_text</text>
+<text x="380" y="510" text-anchor="middle" font-size="11" fill="#2b4c7e">Human: extraction verified; rows grounded in retrieved full text</text>
+<line x1="380" y1="530" x2="380" y2="548" stroke="#555" stroke-width="1.2"/>
+<!-- Appraisal -->
+<rect x="150" y="548" width="460" height="86" rx="8" fill="#f3ecfb" stroke="#6a3d9a" stroke-width="1.5"/>
+<text x="380" y="568" text-anchor="middle" font-weight="bold">Appraisal (MMAT+JBI; AI scored draft; HUMAN confirmed)</text>
+<text x="380" y="586" text-anchor="middle">48/48 human-confirmed descriptors</text>
+<text x="380" y="604" text-anchor="middle">39 high · 9 moderate</text>
+<text x="380" y="622" text-anchor="middle" font-size="11" fill="#6a3d9a">Human decision: 48/48 confirmed (2026-11-04 / 2026-11-08)</text>
+<line x1="380" y1="634" x2="380" y2="652" stroke="#555" stroke-width="1.2"/>
+<!-- Stage-2 re-screen (2026-12-24) -->
+<rect x="150" y="652" width="460" height="76" rx="8" fill="#e7f5e9" stroke="#1e6b2a" stroke-width="1.5"/>
+<text x="380" y="672" text-anchor="middle" font-weight="bold">Stage-2 re-screen (ASReview; HUMAN verdicts 2026-12-24/27)</text>
+<text x="380" y="690" text-anchor="middle">48 confirmed_candidate · 55 rejected · 10 needs_validation → adjudicated</text>
+<text x="380" y="708" text-anchor="middle" font-size="11" fill="#1e6b2a">Dual-LLM blind screen κ = 0.910 · human tiebreak · POL-03 verdicts recorded</text>
+<line x1="380" y1="728" x2="380" y2="746" stroke="#555" stroke-width="1.2"/>
+<!-- Stage-3 extraction completions -->
+<rect x="150" y="746" width="460" height="70" rx="8" fill="#eef3fb" stroke="#2b4c7e" stroke-width="1.5"/>
+<text x="380" y="766" text-anchor="middle" font-weight="bold">Stage-3 extraction completions (2026-12-27)</text>
+<text x="380" y="784" text-anchor="middle">48/48 fulltext-grounded · 307/307 cells verified verbatim</text>
+<text x="380" y="802" text-anchor="middle" font-size="11" fill="#2b4c7e">8 previously-sparse qualitative columns completed; blanks = unknowns</text>
+<line x1="380" y1="816" x2="380" y2="834" stroke="#555" stroke-width="1.2"/>
+<!-- Stage-4 synthesis refresh -->
+<rect x="150" y="834" width="460" height="70" rx="8" fill="#e8f0fe" stroke="#1a5276" stroke-width="1.5"/>
+<text x="380" y="854" text-anchor="middle" font-weight="bold">Stage-4 synthesis refresh (2026-12-27)</text>
+<text x="380" y="872" text-anchor="middle">Narrative updated (SQ1–SQ7) · operating standard · limitations</text>
+<text x="380" y="890" text-anchor="middle" font-size="11" fill="#1a5276">RAISE v4 + provisional trAIce appendix · coverage gate met (48/48 fulltext)</text>
+<line x1="380" y1="904" x2="380" y2="922" stroke="#555" stroke-width="1.2"/>
+<!-- Deliverables -->
+<rect x="120" y="922" width="520" height="96" rx="8" fill="#fdf2f8" stroke="#8e1f5b" stroke-width="1.5"/>
+<text x="380" y="944" text-anchor="middle" font-weight="bold">Deliverables (drafted; human gates)</text>
+<text x="380" y="964" text-anchor="middle" font-size="12">PRISMA-ScR report · PRISMA flow (this diagram, updated) ·</text>
+<text x="380" y="982" text-anchor="middle" font-size="12">RAISE v4 + provisional trAIce appendix · OSF project p2s9w</text>
+<text x="380" y="1000" text-anchor="middle" font-size="11" fill="#8e1f5b">Human: adoption 2026-11-08 (original) / 2026-12-27 (refresh); OSF submission = human browser action</text>
+<!-- Footer -->
+<text x="380" y="1050" text-anchor="middle" font-size="11" fill="#555">Every terminal decision is a named human decision; AI contributions logged per Protocol §7 deliverable 4.</text>
+<text x="380" y="1066" text-anchor="middle" font-size="11" fill="#555">No meta-analysis. Corpus: 48 included in synthesis; 19 accessibility exclusions recorded.</text>
+<text x="380" y="1082" text-anchor="middle" font-size="11" fill="#555">Frozen baseline (2026-11-08) preserved; stages 2-4 additive.</text>
+</g>
+</svg>
