@@ -4,6 +4,8 @@ title: Open Research
 lede: The research methodology and materials behind Sepia Research are preregistered and shared openly through the Open Science Framework (OSF).
 ---
 ## Preregistered methodology
+*Site-wide AI-use disclosure: see [Ethics](/ethics/#ai-use).*
+
 
 The study design, protocol, screening, and analysis plan for the research program behind
 Sepia Research are preregistered publicly: frozen, time-stamped, and never silently changed.

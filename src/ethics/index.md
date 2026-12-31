@@ -16,6 +16,10 @@ Sepia Research operates by a set of professional-genealogy ethical principles. T
   <div class="card"><div class="kicker">Scope</div><h3>No overreach</h3><p>No private-investigator services, surveillance, skip-tracing, legal advice, forensic genetic genealogy, or claims of certification. Licensed or credentialed domains are referred out or declined.</p></div>
 </div>
 
+## AI-use disclosure
+
+Sepia Research uses large language models (LLMs) as assistive tools in parts of its work, for drafting, transcription assistance, summarization, and exploratory analysis. AI is never the final authority: every research finding passes through human review against the actual records, with citation and provenance, before it is presented as a result. Where AI has been used in a deliverable, that use and its limits are disclosed. LLM outputs may contain inaccuracies or fabrications (including plausible-sounding citations); records are therefore checked directly, and anything that cannot be verified is not presented as established. This website's content is developed with the assistance of AI tools and reviewed by the owner before publication. For details on our research pipeline incorporating LLMs, see our [Open Research](/open-research/) page.
+
 <div class="callout-status"><strong>No accreditation implied.</strong> Sepia Research is independent. Ethical principles are drawn from professional standards and applied as operating commitments; membership in APG, BCG, ICAPGen, or another body is not claimed.</div>
 
 <p style="margin-top:24px"><a class="btn btn-primary" href="/contact/">Contact about a research question</a></p>
