@@ -53,14 +53,13 @@
 <text x="380" y="736" text-anchor="middle" font-weight="bold">Re-cribado de la etapa 2 (ASReview; veredictos humanos)</text>
 <text x="380" y="756" text-anchor="middle">48 confirmed_candidate · 55 rechazados · 10 needs_validation →</text>
 <text x="380" y="774" text-anchor="middle">adjudicados (2026-12-24/27)</text>
-<text x="380" y="796" text-anchor="middle" font-size="11" fill="#1e6b2a">Cribado ciego dual-LLM κ = 0.910 · desempate humano ·</text>
+<text x="380" y="796" text-anchor="middle" font-size="11" fill="#1e6b2a">Cribado ciego dual-LLM κ = 0.907 · desempate humano ·</text>
 <text x="380" y="812" text-anchor="middle" font-size="11" fill="#1e6b2a">veredictos POL-03 registrados</text>
 <line x1="380" y1="812" x2="380" y2="832" stroke="#555" stroke-width="1.2"/>
 <!-- Etapa 3 completaciones -->
 <rect x="150" y="832" width="460" height="88" rx="8" fill="#eef3fb" stroke="#2b4c7e" stroke-width="1.5"/>
 <text x="380" y="852" text-anchor="middle" font-weight="bold">Completaciones de extracción de la etapa 3 (2026-12-27)</text>
-<text x="380" y="872" text-anchor="middle">48/48 fundamentados en texto completo ·</text>
-<text x="380" y="890" text-anchor="middle">307/307 celdas verificadas palabra por palabra</text>
+<text x="380" y="872" text-anchor="middle">24/48 artefactos de texto completo · 307/307 celdas verificadas palabra por palabra (48/48 verified_in_text)</text>
 <text x="380" y="910" text-anchor="middle" font-size="11" fill="#2b4c7e">8 columnas cualitativas antes escasas completadas;</text>
 <text x="380" y="926" text-anchor="middle" font-size="11" fill="#2b4c7e">blancos = desconocidos</text>
 <line x1="380" y1="920" x2="380" y2="940" stroke="#555" stroke-width="1.2"/>
@@ -70,7 +69,7 @@
 <text x="380" y="982" text-anchor="middle">Narrativa actualizada (SQ1–SQ7) · estándar operativo ·</text>
 <text x="380" y="1000" text-anchor="middle">limitaciones</text>
 <text x="380" y="1022" text-anchor="middle" font-size="11" fill="#1a5276">Apéndice RAISE v4 + trAIce provisional · compuerta de</text>
-<text x="380" y="1038" text-anchor="middle" font-size="11" fill="#1a5276">cobertura cumplida (48/48 texto completo)</text>
+<text x="380" y="1038" text-anchor="middle" font-size="11" fill="#1a5276">nota de cobertura: 24/48 artefactos de texto completo (48/48 verified_in_text)</text>
 <line x1="380" y1="1020" x2="380" y2="1040" stroke="#555" stroke-width="1.2"/>
 <!-- Entregables -->
 <rect x="120" y="1040" width="520" height="100" rx="8" fill="#fdf2f8" stroke="#8e1f5b" stroke-width="1.5"/>
